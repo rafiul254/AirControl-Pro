@@ -1,0 +1,58 @@
+venv/
+.venv/
+AirControl-Clean/
+AirControl-Fresh/
+Lib/
+Scripts/
+Include/
+__pycache__/
+*.pyc
+*.pkl
+*.task
+*.dll
+*.lib
+*.exe
+data/known_faces/
+data/gesture_samples.json
+data/gesture_model.pkl
+hand_landmarker.task
+screenshot.png
+.idea/
+.vscode/
+
+# ── OS Files ──
+.DS_Store
+Thumbs.db
+desktop.ini
+ehthumbs.db
+
+# ── Logs ──
+*.log
+logs/
+
+# ── Distribution / Build ──
+dist/
+build/
+*.egg-info/
+*.egg
+MANIFEST
+
+# ── Environment Variables ──
+.env
+.env.local
+*.env
+
+# ── Jupyter Notebooks ──
+.ipynb_checkpoints/
+*.ipynb
+
+# ── Test artifacts ──
+.pytest_cache/
+.coverage
+htmlcov/
+
+# ── Temp files ──
+*.tmp
+*.bak
+*.swp
+*~

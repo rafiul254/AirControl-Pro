@@ -18,7 +18,7 @@
 
 <br/>
 
-![Demo](https://via.placeholder.com/900x450/0d1117/58a6ff?text=📽️+Add+your+demo+GIF+here)
+
 
 <br/>
 
